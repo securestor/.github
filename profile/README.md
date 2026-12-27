@@ -2,7 +2,7 @@
   background: linear-gradient(135deg, #0f172a, #020617);
   padding: 40px 0;
 ">
-  <img src="securestor-logo-f47ff89e.png" alt="SecureStor Logo" width="220">
+  <img src="image-1798373767046.png" alt="SecureStor Logo" width="220">
   <p style="color:#e5e7eb; font-size:16px; margin-top:12px;">
     <strong>Enterprise-Grade Artifact Repository with Built-in Security & Compliance</strong>
   </p>
